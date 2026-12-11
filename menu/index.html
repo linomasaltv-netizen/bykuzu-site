@@ -33,4 +33,15 @@ document.getElementById('sofra').hidden=!t;document.getElementById('toplam').tex
 document.getElementById('gonder').href='https://wa.me/905326397388?text='+encodeURIComponent('Merhaba, yer ayırtmak istiyorum. Seçimim:\n'+s.join('\n'))});
 const g=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('aktif',a.hash=='#'+e.target.id))}),{rootMargin:'-30% 0px -60% 0px'});
 document.querySelectorAll('section').forEach(x=>g.observe(x));
-</script></body></html>
+</script><!--PIKSEL--><div id="cerez" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:99;background:#14100c;border-top:1px solid #C9A24B;color:#f3e9d2;padding:12px 16px;font:14px/1.4 sans-serif;text-align:center">Reklam ve ölçümleme için çerez (Meta Pixel) kullanıyoruz. Kabul ederseniz yüklenir. <button id="ck" style="margin:6px 4px;padding:6px 14px;background:#C9A24B;border:0;color:#14100c;border-radius:6px;font-weight:700">Kabul</button><button id="cr" style="padding:6px 14px;background:none;border:1px solid #C9A24B;color:#C9A24B;border-radius:6px">Reddet</button></div>
+<script>
+(function(){var K='bk_cerez',d=document,v=null;try{v=localStorage.getItem(K)}catch(e){}
+function yukle(){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1194466036663608');fbq('track','PageView');
+d.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a');if(!a||!window.fbq)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('wa.me')>-1||h.indexOf('tel:')==0)fbq('track','Contact');
+if(h.indexOf('wa.me')>-1)fbq('track','Lead');
+if(h.indexOf('google.com/maps')>-1)fbq('track','FindLocation')})}
+if(v==='1')yukle();else if(v===null){var b=d.getElementById('cerez');b.hidden=false;
+d.getElementById('ck').onclick=function(){try{localStorage.setItem(K,'1')}catch(e){}b.hidden=true;yukle()};
+d.getElementById('cr').onclick=function(){try{localStorage.setItem(K,'0')}catch(e){}b.hidden=true}}})();
+</script><noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1194466036663608&ev=PageView&noscript=1"/></noscript><!--/PIKSEL--></body></html>

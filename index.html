@@ -48,4 +48,15 @@ footer{text-align:center;padding:40px 20px;border-top:1px solid #C9A24B44} foote
 <a class="dugme dolu" href="https://www.google.com/maps/search/?api=1&query=By+Kuzu+%C3%87iftli%C4%9Fi+Beykoz">Yol tarifi</a><a class="dugme" href="https://wa.me/905326397388">WhatsApp</a><a class="dugme" href="https://search.google.com/local/writereview?placeid=ChIJ28a8IELNyhQRcg6NYHVTHJ4">Google'da yorum yap</a></div></section>
 <footer><img src="img/logo.png" alt="By Kuzu Çiftliği" style="width:150px;margin:auto"><p><a href="https://www.instagram.com/bykuzu.ciftligi/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597123583918">Facebook</a><a href="https://www.tiktok.com/@bykuzuciftligi">TikTok</a><a href="https://www.youtube.com/@bykuzuciftligi/shorts">YouTube Shorts</a></p><p><a href="tel:+905326397388">0532 639 73 88</a></p></footer>
 <script>const o=new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting&&e.target.classList.add('gor')),{threshold:.12});document.querySelectorAll('.belir').forEach(e=>o.observe(e))</script>
-</body></html>
+<!--PIKSEL--><div id="cerez" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:99;background:#14100c;border-top:1px solid #C9A24B;color:#f3e9d2;padding:12px 16px;font:14px/1.4 sans-serif;text-align:center">Reklam ve ölçümleme için çerez (Meta Pixel) kullanıyoruz. Kabul ederseniz yüklenir. <button id="ck" style="margin:6px 4px;padding:6px 14px;background:#C9A24B;border:0;color:#14100c;border-radius:6px;font-weight:700">Kabul</button><button id="cr" style="padding:6px 14px;background:none;border:1px solid #C9A24B;color:#C9A24B;border-radius:6px">Reddet</button></div>
+<script>
+(function(){var K='bk_cerez',d=document,v=null;try{v=localStorage.getItem(K)}catch(e){}
+function yukle(){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1194466036663608');fbq('track','PageView');
+d.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a');if(!a||!window.fbq)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('wa.me')>-1||h.indexOf('tel:')==0)fbq('track','Contact');
+if(h.indexOf('wa.me')>-1)fbq('track','Lead');
+if(h.indexOf('google.com/maps')>-1)fbq('track','FindLocation')})}
+if(v==='1')yukle();else if(v===null){var b=d.getElementById('cerez');b.hidden=false;
+d.getElementById('ck').onclick=function(){try{localStorage.setItem(K,'1')}catch(e){}b.hidden=true;yukle()};
+d.getElementById('cr').onclick=function(){try{localStorage.setItem(K,'0')}catch(e){}b.hidden=true}}})();
+</script><noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1194466036663608&ev=PageView&noscript=1"/></noscript><!--/PIKSEL--></body></html>
